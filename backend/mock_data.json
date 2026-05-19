@@ -1,0 +1,26 @@
+{
+  "course_id": "course_001",
+  "title": "Introduction to Linear Algebra",
+  "chapters": [
+    {
+      "chapter_id": "chapter_1",
+      "title": "Matrices and Determinants",
+      "topics": [
+        {
+          "topic_id": "topic_1",
+          "title": "Determinant of 2x2 Matrix",
+          "content": "The determinant of a 2x2 matrix [[a, b], [c, d]] is calculated as ad - bc. It helps in determining if a matrix is invertible. If the determinant is zero, the matrix is singular.",
+          "video_transcript": "In this video, we discuss determinants. For a 2x2 matrix, we multiply the diagonal elements and subtract the product of off-diagonal elements. This value is crucial for solving systems of linear equations.",
+          "difficulty": "Beginner"
+        },
+        {
+          "topic_id": "topic_2",
+          "title": "Inverse of a Matrix",
+          "content": "The inverse of a matrix A exists only if its determinant is non-zero. For a 2x2 matrix, the inverse is (1/det) * [[d, -b], [-c, a]].",
+          "video_transcript": "Today we look at matrix inversion. The key requirement is a non-zero determinant. We swap diagonal positions and negate off-diagonal elements.",
+          "difficulty": "Intermediate"
+        }
+      ]
+    }
+  ]
+}
